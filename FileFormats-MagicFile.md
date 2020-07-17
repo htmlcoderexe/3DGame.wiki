@@ -16,3 +16,39 @@ followed by that number of
 
  `string `Key then `float `Value
 
+Arrays are written the same way, but with entries just following each other as each "record" is a single data item.
+
+## Ability File (`abilities.gdf`)
+
+It is an `array `of `ModularAbility`, therefore starts with a single `int `specifying number of Abilities written.
+
+Each Ability consists of the following:
+
+`string` ID
+
+`string` Name
+
+`string` Description
+
+`int` Icon (could pack this into a `short` but why complicate code)
+
+`Dictionary<string, float>` Base Values
+
+`Dictionary<string, float>` Growth Values
+
+An `array `of `SkillEffect`.
+
+A `SkillEffect `in turn consists of the following:
+
+`string `Effect Type
+
+`float` Base Time
+
+`float `Delta Time
+
+`float `Base Duration
+
+`float` Delta Duration
+
+An `array `of `string `Parameters.
+
